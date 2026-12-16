@@ -1,0 +1,8 @@
+{
+  "name": "Salfanet Agen",
+  "description": "Portal agen voucher hotspot Salfanet — pantau saldo, buat dan cetak voucher, isi saldo, sesi aktif, dan tiket bantuan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
